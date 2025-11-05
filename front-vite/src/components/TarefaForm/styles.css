@@ -1,0 +1,59 @@
+.form-tarefa {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.form-tarefa h3{
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+.form-tarefa label{
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: 500;
+    color: #555;
+}
+
+.form-tarefa input[type="text"],
+.form-tarefa input[type="date"],
+.form-tarefa textarea{
+    width: 100%;
+    padding: .6rem .8rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-tarefa input[type="text"]:focus,
+.form-tarefa input[type="date"]:focus,
+.form-tarefa textarea:focus{
+    border-color: #0070f3;
+    box-shadow: 0 0 2px rgba(0, 112, 243, 0.2);
+    outline: none;
+}
+
+.form-tarefa textarea{
+    min-height: 100px;
+    resize: none;
+}
+
+.form-tarefa input[type="submit"]{
+    width: 100%;
+    padding: .8rem;
+    background-color: #0070f3;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.form-tarefa input[type="submit"]:hover{
+    background-color: #005bb5;
+}
